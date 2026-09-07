@@ -1,6 +1,6 @@
 {
   "name": "@h4md1/instagram-data-extractor",
-  "version": "1.0.0",
+  "version": "0.3.0",
   "description": "A TypeScript library for extracting post data from Instagram",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -12,7 +12,8 @@
     "build": "npx tsc",
     "prepare": "npm run build",
     "demo": "npm run build && node dist/demo.js",
-    "capture": "npm run build && node dist/debug-fixtures.js"
+    "capture": "npm run build && node dist/debug-fixtures.js",
+    "test": "npm run build && node --test test/*.test.js"
   },
   "keywords": [
     "instagram",
@@ -38,5 +39,8 @@
   "homepage": "https://github.com/killerwolf/instagram-data-extractor#readme",
   "bin": {
     "instagram-data-extractor": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
